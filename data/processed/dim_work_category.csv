@@ -1,0 +1,9 @@
+category_id,category_code,category_name,unit_of_measure,discipline
+1,CAT-01,Site Clearing & Earthwork,CUM,Earthworks
+2,CAT-02,Plain & Reinforced Concrete (RCC),CUM,Structural
+3,CAT-03,Structural Steel & Reinforcement,MT,Structural
+4,CAT-04,Bituminous Pavement & Wearing Coat,SQM,Pavement
+5,CAT-05,Stormwater & Subsurface Drainage,RM,Hydraulics
+6,CAT-06,"Culverts, Piers & Retaining Walls",CUM,Structural
+7,CAT-07,"MEP, Lighting & Utility Shifting",LS,Utilities
+8,CAT-08,Finishing & Road Safety Furniture,KM,Finishing

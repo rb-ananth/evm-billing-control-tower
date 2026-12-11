@@ -1,0 +1,7 @@
+contractor_id,contractor_code,contractor_name,tier_grade,registration_state,years_experience,risk_profile
+1,CTR-01,Apex Civil Infra Ltd,Tier-1,Maharashtra,24,Low
+2,CTR-02,Deccan Earthworks & Roads,Tier-1,Telangana,18,High - Schedule & Billing
+3,CTR-03,Horizon Bridges & Structures,Tier-2,Karnataka,14,High - Cost & Payment Lag
+4,CTR-04,Kaveri Urban Utilities Pvt Ltd,Tier-2,Tamil Nadu,12,Medium - Over-Billing
+5,CTR-05,Vindhya Infrastructure Corp,Tier-2,Uttar Pradesh,11,Critical - Multi-Risk
+6,CTR-06,Sahyadri Buildcon Pvt Ltd,Tier-1,Gujarat,21,Low

@@ -1,0 +1,13 @@
+project_id,project_code,project_name,sector,state_region,contract_value,start_date,planned_end_date,funding_agency,project_manager
+1,PRJ-01,NH-48 Six-Laning Corridor,Highways,Maharashtra,42000.0,2024-01-01,2025-12-31,NHAI,A. Deshmukh
+2,PRJ-02,Metro Line-4 Elevated Viaduct,Urban Transit,Maharashtra,68000.0,2024-01-01,2025-12-31,MMRDA,R. Kulkarni
+3,PRJ-03,Cauvery Bulk Water Transmission,Water Supply,Karnataka,31000.0,2024-01-01,2025-12-31,AMRUT 2.0,S. Nair
+4,PRJ-04,Smart City Stormwater Spine,Stormwater & Drainage,Tamil Nadu,19500.0,2024-01-01,2025-12-31,Smart Cities Mission,K. Sundaram
+5,PRJ-05,District Super-Specialty Hospital,Healthcare Infra,Gujarat,24000.0,2024-01-01,2025-12-31,State Health Mission,P. Patel
+6,PRJ-06,Sabarmati Riverfront Embankment,Irrigation & Flood,Gujarat,28500.0,2024-01-01,2025-12-31,State Water Board,M. Shah
+7,PRJ-07,Jaipur Ring Road ROB Package-2,Rail Overbridges,Rajasthan,21500.0,2024-01-01,2025-12-31,Ministry of Railways,V. Rathore
+8,PRJ-08,Kanpur Trunk Sewer & STP Civil,Water Supply,Uttar Pradesh,36000.0,2024-01-01,2025-12-31,Namami Gange,N. Verma
+9,PRJ-09,Chennai Port Freight Access Road,Highways,Tamil Nadu,39000.0,2024-01-01,2025-12-31,NHAI,D. Krishnan
+10,PRJ-10,Bengaluru Peripheral Grid Substation,Power Infra,Karnataka,17500.0,2024-01-01,2025-12-31,KPTCL,H. Gowda
+11,PRJ-11,Lucknow Arterial Flyover & Slip,Urban Transit,Uttar Pradesh,33000.0,2024-01-01,2025-12-31,State PWD,R. Tiwari
+12,PRJ-12,Pune Ring Road Tunnel Approach,Highways,Maharashtra,51000.0,2024-01-01,2025-12-31,MSRDC,S. Joshi
